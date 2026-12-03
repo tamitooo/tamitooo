@@ -27,4 +27,4 @@ Me interesa el desarrollo de software, tanto frontend como backend, y la intelig
 
 ## Herramientas
 
-Python, C++, TypeScript, JavaScript, Java, SQL, React, Next.js, React Native, Tailwind CSS, Git, Figma
+Python, C++, TypeScript, JavaScript, SQL, React, Next.js, React Native, Tailwind CSS, Git, Figma
