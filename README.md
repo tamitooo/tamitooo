@@ -15,6 +15,11 @@ Me interesa el desarrollo de software, tanto frontend como backend, y la intelig
 | [ConnectU](https://github.com/tamitooo/hackathon-tecsupp) | Hackathon TECSUP 2024: plataforma para prevenir la desercion universitaria. | TypeScript |
 | [Patricia Tree](https://github.com/tamitooo/Visualizacion-de-Patricia-Tree-python) | Visualizacion interactiva de un Arbol Patricia. | Python |
 
+## Diseno UI/UX (Figma)
+
+- [Tienda de electronicos](https://www.figma.com/design/vr9FVsmXo6CZVng1BqdWui/venta-de-electr%C3%B3nicos): diseno de la tienda online implementada en [Frontend PF](https://github.com/tamitooo/frontend-PF).
+- [Catalogo digital del Museo MAC](https://www.figma.com/site/U2ZWaYCIcSY7dZJRme1hYQ/pi3): diseno de una pagina web para la base de datos de obras del Museo de Arte Contemporaneo de Lima (curso Proyecto Interdisciplinario 3, [repositorio](https://github.com/ReatorG/mac-digital-catalog)).
+
 ## Proyectos para empresas (repositorios privados)
 
 - **Atento - Acelerador de Aprendizaje:** desarrollo de gran parte del frontend de una plataforma de entrenamiento para agentes de ventas, con vistas para agentes, supervisores y administradores. Next.js, TypeScript, Tailwind.
