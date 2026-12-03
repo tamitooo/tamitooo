@@ -2,7 +2,7 @@
 
 Estudiante de Ciencia de la Computacion en UTEC (Lima, Peru).
 
-Me interesa la computacion grafica, la interaccion humano-computador y el desarrollo frontend: que las cosas funcionen bien y tambien se vean como deben verse.
+Me interesa el desarrollo de software, tanto frontend como backend, y la inteligencia artificial. Me gusta que las cosas funcionen bien y tambien se vean como deben verse.
 
 ## Proyectos destacados
 
