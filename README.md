@@ -20,9 +20,9 @@ Me interesa el desarrollo de software, tanto frontend como backend, y la intelig
 - [Tienda de electronicos](https://www.figma.com/design/vr9FVsmXo6CZVng1BqdWui/venta-de-electr%C3%B3nicos): diseno de la tienda online implementada en [Frontend PF](https://github.com/tamitooo/frontend-PF).
 - [Catalogo digital del Museo MAC](https://www.figma.com/site/U2ZWaYCIcSY7dZJRme1hYQ/pi3): diseno de una pagina web para la base de datos de obras del Museo de Arte Contemporaneo de Lima (curso Proyecto Interdisciplinario 3, [repositorio](https://github.com/ReatorG/mac-digital-catalog)).
 
-## Proyectos para empresas (repositorios privados)
+## Proyectos con cliente real (repositorios privados)
 
-- **Atento - Acelerador de Aprendizaje:** desarrollo de gran parte del frontend de una plataforma de entrenamiento para agentes de ventas, con vistas para agentes, supervisores y administradores. Next.js, TypeScript, Tailwind.
+- **Atento - Acelerador de Aprendizaje** (curso Ingenieria de Software): plataforma de entrenamiento para agentes de ventas, desarrollada en equipo con roles definidos (project manager, analistas y desarrolladores) a partir de los requerimientos de Atento como cliente. Mi rol fue desarrollo frontend: vistas para agentes, supervisores y administradores. Next.js, TypeScript, Tailwind.
 
 ## Herramientas
 
