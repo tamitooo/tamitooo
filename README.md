@@ -22,6 +22,7 @@ Me interesa el desarrollo de software, tanto frontend como backend, y la intelig
 
 ## Proyectos con cliente real (repositorios privados)
 
+- **INIA - App de estimacion de peso vivo caprino** (voluntariado, 2026, en desarrollo): aplicacion movil para el Instituto Nacional de Innovacion Agraria que estima el peso de cabras a partir de medidas morfometricas, para productores y extensionistas. Mi rol fue el desarrollo frontend de la app: pantallas, calculadora, seguimiento de animales, roles de usuario y sincronizacion con el backend. React Native (Expo), TypeScript.
 - **Atento - Acelerador de Aprendizaje** (curso Ingenieria de Software): plataforma de entrenamiento para agentes de ventas, desarrollada en equipo con roles definidos (project manager, analistas y desarrolladores) a partir de los requerimientos de Atento como cliente. Mi rol fue desarrollo frontend: vistas para agentes, supervisores y administradores. Next.js, TypeScript, Tailwind.
 
 ## Herramientas
